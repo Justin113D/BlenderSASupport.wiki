@@ -14,7 +14,7 @@ To **update** the add-on, simply repeat these steps whenever the add-on has been
 
 # Getting the Sonic Adventure Tool-set
 The add-on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Tool-set** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice. \
-**NOTE:** Some tools can only be used when the Sonic Adventure DX modloader is set up, such as the Project manager, which is important when editing models for that game!
+**NOTE:** Some tools for **Sonic Adventure DX** can only be used when its **modloader** is set up, such as the Project manager, which is important when ripping or editing models for that game!
 
 # Installing the modloader
 Totally new to modding the Sonic Adventure games? \
