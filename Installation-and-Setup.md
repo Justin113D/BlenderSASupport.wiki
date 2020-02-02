@@ -1,5 +1,5 @@
 # How to install the Blender add-on
-**First of all**, you need to make sure that you are running the latest stable release of **Blender** (as of writing this, the newest version is **2.81.16**). I myself prefer to run Blender through *Steam*, as it will automatically update whenever there is a new version released (*and it will track how much time you've spent modeling =p*).
+**First of all**, you need to make sure that you are running the latest stable release of [**Blender**](https://www.blender.org/) (as of writing this, the newest version is **2.81.16**). I myself prefer to run Blender through [*Steam*](https://store.steampowered.com/app/365670), as it will automatically update whenever there is a new version released (*and it will track how much time you've spent modeling =p*).
 
 Next, follow these steps to **install the add-on**: \
 **1.** Download [the repository as a **.zip**](https://github.com/Justin113D/BlenderSASupport/archive/master.zip) (do not unpack it!) \
