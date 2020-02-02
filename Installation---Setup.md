@@ -1,4 +1,4 @@
-# How to install the Blender addon
+# How to install the Blender add-on
 **First of all**, you need to make sure that you are running the latest stable release of **Blender** (as of writing this, the newest version is **2.81.16**). I myself prefer to run Blender through *Steam*, as it will automatically update whenever there is a new version released (*and it will track how much time you've spent modeling =p*).
 
 Next, follow these steps to **install the add-on**: \
@@ -10,15 +10,13 @@ Next, follow these steps to **install the add-on**: \
 **6. Select the .zip file** and press enter
 
 Congratulations! You have successfully installed the add-on! \
-To **update** the add-on, simply repeat these steps whenever the add-on has been updated ***and restart blender after installing*** or press the f8 key to reload the add-on.
+To **update** the add-on, simply repeat these steps whenever the add-on has been updated ***and restart blender after installing*** or press the F8 key to reload the add-on.
 
-# Getting the Sonic Adventure Toolset
-The add-on on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Toolset** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice.
+# Getting the Sonic Adventure Tool-set
+The add-on on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Tool-set** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice.
 
 # Running mods
-Totally new to modding the Sonic Adventure games? No problem! I'll run you through the modloaders for both games! \
-**Note** that its the easiest if you are using the Steam versions of the game.
-
-## Sonic Adventure DX
-
-## Sonic Adventure 2
+Totally new to modding the Sonic Adventure games? \
+You will need to get the mod loader for the game that you want to mod: \
+[**Sonic Adventure DX**](http://info.sonicretro.org/SADX_Mod_Loader) \
+[**Sonic Adventure 2**](http://info.sonicretro.org/SA2_Mod_Loader)
