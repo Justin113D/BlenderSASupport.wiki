@@ -13,9 +13,10 @@ Congratulations! You have successfully installed the add-on! \
 To **update** the add-on, simply repeat these steps whenever the add-on has been updated ***and restart blender after installing*** or press the F8 key to reload the add-on.
 
 # Getting the Sonic Adventure Tool-set
-The add-on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Tool-set** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice.
+The add-on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Tool-set** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice. \
+**NOTE:** Some tools can only be used when the Sonic Adventure DX modloader is set up, such as the Project manager, which is important when editing models for that game!
 
-# Running mods
+# Installing the modloader
 Totally new to modding the Sonic Adventure games? \
 You will need to get the mod loader for the game that you want to mod: \
 [**Sonic Adventure DX**](http://info.sonicretro.org/SADX_Mod_Loader) \
