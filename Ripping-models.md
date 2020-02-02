@@ -14,11 +14,11 @@ Models are stored in **mdl** and **lvl** files, both of which have 3 types:
 - **SA2B** (***.sa2bmdl**, ***.sa2blvl**) - Mainly used for stages, as sa2blvl stages are the only ones that can display 
  **real-time shadows**
 
-The model locations for Sonic Adventure 2 are pretty straight forward for the most part:
+The model locations for **Sonic Adventure 2 projects** are pretty straight forward for the most part:
 - **Stages** are found in the levels folder (lvl files)
 - **Objects** in the objects folder (mdl files)
 - etc.
-- **Character models** can be found in the **resources folder** (of the **project directory**. Not the initial game directory)
+- **Character models** can be found in the **resource folder**. They are actually stored in **.prs** files, but the project manager automatically splits them and puts the split models into their own folders
 - Many **other models** are stored in the "**Data_DLL**" folder
   - **Chao models** are located in "**\Data_DLL\AL_RootObject**"
 
@@ -36,10 +36,14 @@ You can export from SAMDL and SALVL using "**File -> Export -> Assimp export**" 
 
 ### Textures
 
-As for **textures**, most textures are located inside the **resources folder** of **the game** (not of the project!). For the most part their file extension is **.prs**, but some specific textures are ending on **.pak** and **.GVR**. \
-**NOTE:** Textures are not the only files that use the **prs** file extension (as "prs" just tells us that the original file was compressed using prs compression) \
-Most textures have a "**tex**" or "**tx**" inside their name (e.g. "**sonictex.prs**", "**landtx01.prs**", etc.). You can open those texture files with the **Texture editor** that comes with **SATools**. \
-The textures for the character models have the same name as those of the models, but with "tex" instead of "mdl" (e.g. "**sonicmdl.prs**" -> "**sonictex.prs**").
+As for **textures**, most textures are located in "**Sonic Adventure 2/resource/gd_PC**". \
+For the most part their **file extension** is **.prs**, but some specific textures are ending on **.pak** and **.GVP**. \
+You can **open texture files** using **Texture editor** from **SATools**. \
+**NOTE:** Textures are not the only files that use the **prs** file extension (as "prs" just tells us that the original file was compressed using prs compression)
+
+Most textures have a "**tex**" or "**tx**" inside their name (e.g. "**sonictex.prs**", "**landtx01.prs**", etc.). \
+The textures for the character models have the same name, but with "**tex**" instead of "**mdl**" \
+(e.g. "**sonicmdl.prs**" -> "**sonictex.prs**").
 
 To find the correct **texture file** for a **stage**:
 - **Blender**: After importing the stage, go to **Properties -> Scene -> SA File info**, there open the "**texture list**" box; The texture name should be in the "**texture file name**" field
