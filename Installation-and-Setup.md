@@ -13,11 +13,12 @@ Congratulations! You have successfully installed the add-on! \
 To **update** the add-on, simply repeat these steps whenever the add-on has been updated ***and restart blender after installing*** or press the F8 key to reload the add-on.
 
 # Getting the Sonic Adventure Tool-set
-The add-on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Tool-set** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice. \
-**NOTE:** Some tools for **Sonic Adventure DX** can only be used when its **modloader** is set up, such as the Project manager, which is important when ripping or editing models for that game!
+The add-on is not able to do everything on its own; You will also need some of the tools that you can find the the **Sonic Adventure Tool-set** by Mainmemory, short: **SATools**. You can download the newest version [**here**](http://mm.reimuhakurei.net/SA%20Tools.7z), and then unpack the files in a location of your choice.
+
+**NOTE:** The SADX tools will only work when the your version of SADX is equal to the 2004 release (**not the steam release**)! To convert, check the section below (on how to install the sadx modloader).
 
 # Installing the modloader
 Totally new to modding the Sonic Adventure games? \
 You will need to get the mod loader for the game that you want to mod: \
-[**Sonic Adventure DX**](http://info.sonicretro.org/SADX_Mod_Loader) \
+[**Sonic Adventure DX**](https://www.moddb.com/mods/sadx-dreamcast-conversion/news/new-mod-installer-now-available1) \
 [**Sonic Adventure 2**](http://info.sonicretro.org/SA2_Mod_Loader)
