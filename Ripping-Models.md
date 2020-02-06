@@ -50,3 +50,29 @@ To find the correct **texture file** for a **stage**:
 - **SATools**: Open the stage using **SALVL**. You can already see the file name you are looking for when the program is asking for a texture file, but if you already skipped that part/selected a texture file, you can still find the texture file name in "**File -> Edit Info**".
 
 A more detailed list of texture locations can be found [**here**](https://info.sonicretro.org/SCHG:Sonic_Adventure_2/Textures)
+
+### Animations
+To rip an animation, you are gonna need an armature. Some models that have animations do not have one on import.
+
+In order to **convert them to an armature**, import the model, then select *only* the **root object** of the model (the object with the prefix "**000**"), then in **properties** or the **3d view toolbar**, open the submenu "SA Tools" and select the button "**Armature from objects**" \
+This will generate an armature and duplicate meshes which work with the newly created armature. You can then delete the old objects. \
+
+Most animations that you are looking for will be in the projects resource folder. The folders ending with "**mtn**" (short for "**motion**") contain "**.saanim**" files, which hold the animations for the characters. \
+First you are gonna need to use the "**AnimJSONConverter**" from SATools. \
+Simply start the program, enter the file path and hit enter.
+
+To convert **all files in a folder** at once, create a **batch** file (file ending "**.bat**") and enter the following:
+```
+@ECHO OFF
+FOR /R %%F in (*.saanim) do (
+"YOUR/PATH/TO/AnimJSONConvert.exe" "%%F"
+)
+```
+Then start cmd/powershell in the folder with all the animations, paste the path to the batch file and hit enter. This will convert all saanim files in the folder (and also in the folders of the folder).
+
+Now, to **import an animation** into blender, **select the armature**, then go to \
+"**Properties -> Scene -> SA File Info**" where at the bottom you will the "**Load Anim JSON file**" button.
+
+Once you press it, you can select and import as many .json files as you want.
+
+The animations will be loaded as seperate **actions**, which you can now select for the armature.
