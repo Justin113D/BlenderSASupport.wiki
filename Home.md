@@ -9,4 +9,4 @@ In this guide, I will explain how to utilize **this add-on and SATools** to inje
 The first thing that you want to do is set everything up so that you can start to work!
 
 ### [Ripping models](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models)
-If you are just here to get the models, then this page is what you are looking for
+If you are just here to get the models, textures and animations, then this page is what you are looking for
