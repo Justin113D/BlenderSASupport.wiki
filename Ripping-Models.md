@@ -58,6 +58,7 @@ In order to **convert them to an armature**, import the model, then select *only
 This will generate an armature and duplicate meshes which work with the newly created armature. You can then delete the old objects. \
 
 Most animations that you are looking for will be in the projects resource folder. The folders ending with "**mtn**" (short for "**motion**") contain "**.saanim**" files, which hold the animations for the characters. \
+**Chao animations** are located in "**Data_DLL/al_motion_table**"
 First you are gonna need to use the "**AnimJSONConverter**" from SATools. \
 Simply start the program, enter the file path and hit enter.
 
