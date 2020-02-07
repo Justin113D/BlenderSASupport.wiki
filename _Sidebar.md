@@ -1,2 +1,4 @@
-- **[Introduction](https://github.com/Justin113D/BlenderSASupport/wiki)**
-- **[Installation and Setup](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup)**
+- **[Introduction](https://github.com/Justin113D/BlenderSASupport/wiki#how-to-create-model-mods-for-the-sonic-adventure-games)**
+  - **[Installation and Setup](https://github.com/Justin113D/BlenderSASupport/wiki#installation-and-setup)**
+  - **[Ripping Models](https://github.com/Justin113D/BlenderSASupport/wiki#how-to-create-model-mods-for-the-sonic-adventure-games)**
+  - **[Addon UI](https://github.com/Justin113D/BlenderSASupport/wiki#addon-ui)**
