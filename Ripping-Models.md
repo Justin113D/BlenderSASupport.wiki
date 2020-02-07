@@ -5,6 +5,11 @@ You can name the project whatever you want, i prefer to just name it "Ripping". 
 You should now be able to locate the projects file in the **Project folder** created in the **directory of the game**, which is where you should be able to find all models that have been found so far.
 
 ## Sonic Adventure DX
+### Models
+
+### Textures
+
+### Animations
 
 ## Sonic Adventure 2
 ### Models
