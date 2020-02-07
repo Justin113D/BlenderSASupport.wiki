@@ -72,7 +72,7 @@ FOR /R %%F in (*.saanim) do (
 Then start **cmd/powershell in the folder with all the animations**, paste the **path to the batch file** and hit enter. This will convert all saanim files in the folder (and also in the folders of the folder).
 
 Now, to **import an animation** into blender, **select the armature**, then go to \
-"**[Properties -> Scene Properties](https://docs.blender.org/manual/en/latest/scene_layout/scene/properties.html) -> SA File Info**" where at the bottom you will the "**Load Anim JSON file**" button.
+"**[Properties](https://docs.blender.org/manual/en/latest/editors/properties_editor.html) -> [Scene Properties](https://docs.blender.org/manual/en/latest/scene_layout/scene/properties.html) -> SA File Info**" where at the bottom you will the "**Load Anim JSON file**" button.
 
 Once you press it, you can select and import as many .json files as you want.
 
