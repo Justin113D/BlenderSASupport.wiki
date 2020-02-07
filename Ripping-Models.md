@@ -79,3 +79,5 @@ Now, to **import an animation** into blender, **select the armature**, then go t
 Once you press it, you can select and import as many .json files as you want.
 
 The animations will be loaded as seperate **actions**, which you can now select for the armature.
+
+A detailed list of most animations in sonic adventure 2 can be found **[here](http://info.sonicretro.org/SCHG:Sonic_Adventure_2/Animation_Files)**
