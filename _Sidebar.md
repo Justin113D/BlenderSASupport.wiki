@@ -1,6 +1,6 @@
 **[Introduction](https://github.com/Justin113D/BlenderSASupport/wiki#how-to-create-model-mods-for-the-sonic-adventure-games)**
 
-**[Installation and Setup](https://github.com/Justin113D/BlenderSASupport/wiki#installation-and-setup)**
+**[Installation and Setup](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#how-to-install-the-blender-add-on)**
 - **[Blender Addon](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#how-to-install-the-blender-add-on)**
 - **[Getting SATool](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
 - **[Modloaders](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
@@ -15,9 +15,11 @@
   - **[Textures](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#textures-1)**
   - **[Animations](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#animations-1)**
 
-**[Addon UI](https://github.com/Justin113D/BlenderSASupport/wiki#addon-ui)**
-- **[]()**
-- **[]()**
-
-- **[]()**
+**[Addon UI](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#blender-addon-ui)**
+- **[Import/Export](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#importexport)**
+- **[Tools](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#tools)**
+- **[File info](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#file-info)**
+- **[Object Properties](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#object-properties)**
+- **[Mesh Properties](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#mesh-properties)**
+- **[Material Properties](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#material-properties)**
 
