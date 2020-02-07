@@ -9,7 +9,8 @@ Next, follow these steps to **install the add-on**: \
 **5.** Navigate to the download folder (or wherever you have stored the downloaded .zip file) \
 **6. Select the .zip file** and press enter
 
-Congratulations! You have successfully installed the add-on! \
+Congratulations! You have successfully installed the add-on!
+
 To **update** the add-on, simply repeat these steps whenever the add-on has been updated ***and restart blender after installing*** or press the F8 key to reload the add-on.
 
 # Getting the Sonic Adventure Tool-set
