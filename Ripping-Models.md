@@ -52,7 +52,7 @@ To find the correct **texture file** for a **stage**:
 A more detailed list of texture locations can be found [**here**](https://info.sonicretro.org/SCHG:Sonic_Adventure_2/Textures)
 
 ### Animations
-To rip an animation, you are gonna need an **armature**. Some models that have animations do not have one automatically on import.
+To rip an animation, you are gonna need an **armature**. Some models that have animations do not have one automatically on import; If its **not an armature after importing**, then you will need to **convert it first**:
 
 In order to **convert them to an armature**, import the model, then select **only** the **root object** of the model (the object with the prefix "**000**"), then in **properties** or the **3d view toolbar**, open the submenu "**SA Tools**" (not the external toolset >.>) and select the button "**Armature from objects**" \
 This will generate an armature and duplicate meshes which work with the newly created armature. You can then delete the old objects. \
