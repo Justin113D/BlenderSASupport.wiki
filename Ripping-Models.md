@@ -54,7 +54,7 @@ A more detailed list of texture locations can be found [**here**](https://info.s
 ### Animations
 To rip an animation, you are gonna need an **armature**. Some models that have animations do not have one automatically on import.
 
-In order to **convert them to an armature**, import the model, then select **only** the **root object** of the model (the object with the prefix "**000**"), then in **properties** or the **3d view toolbar**, open the submenu "SA Tools" and select the button "**Armature from objects**" \
+In order to **convert them to an armature**, import the model, then select **only** the **root object** of the model (the object with the prefix "**000**"), then in **properties** or the **3d view toolbar**, open the submenu "**SA Tools**" (not the external toolset >.>) and select the button "**Armature from objects**" \
 This will generate an armature and duplicate meshes which work with the newly created armature. You can then delete the old objects. \
 
 Most animations that you are looking for will be in the projects resource folder. The folders ending with "**mtn**" (short for "**motion**") contain "**.saanim**" files, which hold the animations for the characters. \
