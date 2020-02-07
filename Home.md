@@ -10,3 +10,6 @@ The first thing that you want to do is set everything up so that you can start t
 
 ### [Ripping models](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models)
 If you are just here to get the models, textures and animations, then this page is what you are looking for
+
+### [Addon UI](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI)
+A detailed documentation of the UI components that have been added with the ad-don.
