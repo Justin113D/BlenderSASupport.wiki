@@ -6,6 +6,7 @@ The addon adds **several new submenus** to edit and set data necessary for expor
 - **[Topbar -> File -> Import](https://docs.blender.org/manual/en/latest/files/import_export.html)**
 - **[Topbar -> File -> Export](https://docs.blender.org/manual/en/latest/files/import_export.html) ->
     SA Formats**
+
 (Description WIP)
 
 ## Tools
