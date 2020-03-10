@@ -2,7 +2,7 @@
 
 **[Installation and Setup](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#how-to-install-the-blender-add-on)**
 - **[Blender Addon](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#how-to-install-the-blender-add-on)**
-- **[Getting SATool](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
+- **[Getting SATools](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
 - **[Modloaders](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
 
 **[Ripping Models](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#how-to-rip-models)**
