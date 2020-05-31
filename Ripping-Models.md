@@ -6,7 +6,7 @@ Here's a guide on how to use this Addon with the files from the Sonic Adventure 
 
 Before we get started, you'll need to dump out the game assets by creating a Mod Project using the [SA Tools](https://github.com/sonicretro/sa_tools/). You can download the latest build [here](https://mm.reimuhakurei.net/SA%20Tools.7z)
 
-## Project Setup Quickguide
+## SA Tools Project Setup Quickguide
 Just open up the Project Manager tool in the SA Tools download. If you're a first time user, it will prompt you to setup paths to your game installs. Once you have set up the paths, all you will need to do then is setup a **New Project**. Select the game you want to rip the assets from, give you're project a name (something like "Rips" will do), and press the create. It'll extract all of the assets to a Projects folder. 
 
 You can read more on this, and learn more on where specific files and assets will be, on the [Asset Info page](Asset-Info). 
