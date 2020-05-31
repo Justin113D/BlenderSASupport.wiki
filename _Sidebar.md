@@ -1,19 +1,15 @@
 **[Introduction](https://github.com/Justin113D/BlenderSASupport/wiki#how-to-create-model-mods-for-the-sonic-adventure-games)**
 
-**[Installation and Setup](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#how-to-install-the-blender-add-on)**
-- **[Blender Addon](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#how-to-install-the-blender-add-on)**
-- **[Getting SATools](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
-- **[Modloaders](https://github.com/Justin113D/BlenderSASupport/wiki/Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
+**[Installation and Setup](Installation-and-Setup#how-to-install-the-blender-add-on)**
+- **[Blender Addon](Installation-and-Setup#how-to-install-the-blender-add-on)**
+- **[Getting SATools](Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
+- **[Modloaders](Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
 
-**[Ripping Models](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#how-to-rip-models)**
-- **[Sonic Adventure DX](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#sonic-adventure-dx)**
-  - **[Models](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#models)**
-  - **[Textures](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#textures)**
-  - **[Animations](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#animations)**
-- **[Sonic Adventure 2](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#sonic-adventure-2)**
-  - **[Models](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#models-1)**
-  - **[Textures](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#textures-1)**
-  - **[Animations](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-Models#animations-1)**
+**[Ripping Models](Ripping-Models)**
+
+**[Asset Information](Asset-Info)**
+- **[Sonic Adventure DX](Asset-Info#sonic-adventure)**
+- **[Sonic Adventure 2](Asset-Info#sonic-adventure-2)**
 
 **[Addon UI](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#blender-addon-ui)**
 - **[Import/Export](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#importexport)**
