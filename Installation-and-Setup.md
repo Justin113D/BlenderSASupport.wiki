@@ -23,3 +23,5 @@ Totally new to modding the Sonic Adventure games? \
 You will need to get the mod loader for the game that you want to mod: \
 [**Sonic Adventure DX**](https://www.moddb.com/mods/sadx-dreamcast-conversion/news/new-mod-installer-now-available1) \
 [**Sonic Adventure 2**](http://info.sonicretro.org/SA2_Mod_Loader)
+
+<!--All image reference go below this line.-->
