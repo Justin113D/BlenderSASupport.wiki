@@ -1,20 +1,28 @@
-# How to Import Models
-This guide aims to give an in-depth walkthrough on how to import models and levels from the Sonic Adventure titles using this Blender Addon. **This guide is strictly for importing files.**
+<div style="text-align:center"><img src="images/logo/logo-import.png" /></div>
+
+---
+
+### This guide aims to give an in-depth walkthrough on how to import models and levels from the Sonic Adventure titles using this Blender Addon. This guide is strictly for importing files.
 
 ## SA Tools, Projects, and Files
-Before we get started, you'll need to dump out the game assets by creating a Mod Project using the [SA Tools](https://github.com/X-Hax/sa_tools/). You can download the latest build [here](https://mm.reimuhakurei.net/SA%20Tools.7z)
+Before we get started, you'll need to dump out the game assets by creating a Mod Project using the [SA Tools](https://github.com/X-Hax/sa_tools/). You can download the latest builds through the following links: 
+ - [SA Tools x86](https://mm.reimuhakurei.net/SA%20Tools.7z)
+ - [SA Tools x64](https://mm.reimuhakurei.net/SA%20Tools%20x64.7z)
 
-Please follow the tutorial for the [SA Tools Hub](https://github.com/X-Hax/sa_tools/wiki/SA-Tools-Hub) for setting up projects. Once you have created a project following this guide, you can follow the below steps to import models and levels all you wish. 
+Please follow the tutorial for the [SA Tools Hub](https://github.com/X-Hax/sa_tools/wiki/SA-Tools-Hub) for setting up projects. Once you have created a project, the below steps will cover importing models and levels from your project into Blender.
 
 ## Importing a Model or Stage
-The process to import a model or a stage is really straight forward. All it takes is making sure the addon is installed ([see here for installation guide](Installation-and-Setup)), and then importing through Blender.
+**In case you made it here without having the addon installed, please ([see here for installation guide](Installation-and-Setup)).**
 
-Simply navigate to one of the following options:
+There are two methods for importing assets into Blender. The first method is your standard **File -> Import**. 
   - To import **Model** files: "**File -> Import -> Sonic Adv. Model (.*mdl)**"
   - To import **Level** files: "**File -> Import -> Sonic Adv. Level (.*lvl)**"
 
-Below is a screenshot of the File Dialogue box.\
 ![menu_file]\
+
+The second method to import models is done directly in the Tools panel in the SA Tools tab within the Viewport. The **Import** ***MDL** and **Import** ***LVL** buttons do exactly what their names imply.\
+![vp_tools]
+
 Once your asset is imported, you should be able to start taking a look around it in the main scene in Blender. Please note, some levels may take a second to import as they may have a lot of data to be processed. You may also need to increase your view distance if you would like to see the level without it clipping.
 
 **Example Character Import**\
@@ -32,21 +40,18 @@ First, you will need to export your textures to a Texture Pack. This can be done
 
 Once your textures are saved to a folder with index.txt, it should look a little something like this:\
 ![ex_texpack]\
-In Blender, navigate to the Scene Properties Tab ![icon_sceneproperties] and scroll down to the SA File Info panel:\
-![pan_safileinfo]
+In the Scene Information panel of the SA Tools tab, you'll find the Texture List Info box. This will show any loaded textures for use in your scene.\
+![pan_texlist]
 
 Expand the Texture List properties, and click on the Texture List Specials button ![icon_texspecials]. Then select the Import SA Tex File option:\
-![pan_safileinfo_tex]
+![pan_teximport]
 
 The addon currently supports two methods of input, Texture Packs or a Texlist file. This guide strictly refers to using a Texture Pack. 
 
-Navigate to your exported Texture Pack folder and open the index.txt file. This will automatically import the textures into the scene. Now all you have to do is go to the Active Tools & Workspace Settings Tab ![icon_activetool] and press the Update Materials button. \
-![pan_satools]
+At the bottom of the Scene Panel in the SA Tools Tab, you'll find the update materials button. Simply click the button and your model will now be using the correct textures.\
+![pan_updmats]
 
-An alternative way to do this same thing is to open the Tools Sidebar options (N key), go to the SA Tools, and press the Update Materials button in there.\
-![pan_satools_workspace]
-
-Once you have updated the materials, your model or level import will be textured! Huzzah!
+Once you have updated the materials, your model or level import will be textured! Huzzah!\
 ![ex_dxsonic_tex]
 
 ## Importing Animations for Models
@@ -65,8 +70,8 @@ If you have imported a mesh with an armature, you can skip to [Animation Convers
 To convert a non-armature, simple select the ***root node*** of your object. It will be the very first object in the imported collection.\
 ![scn_obj]
 
-Once selected, go to the Active Tool & Workspace tab ![icon_activetool] and press the **Armature from Objects** button.\
-![pan_satools_arm]
+Once selected, go to the Tools panel within the SA Tools Viewport Panels and press the **Armature from objects** button.\
+![pan_animtools]
 
 A prompt with will open asking you for a Rotation mode and if you wish to merge the meshes. 
 - Rotation Mode
@@ -81,35 +86,23 @@ Once you have adjusted the options the way you want them, simply press **OK** an
 
 Woohoo! Now you're ready to properly import your animation data to the scene!
 
-## Converting *.saanim to *.json
+## Converting SA Animation files to JSON
 Once you have the armature object, you need to make sure your animation files are in the .json format before you can import them. 
 
 There are two methods to do this. 
 
 ### Method 1:
-Within the SA Tools Hub, with an open Project, you can simply right click on .saanim files and use the Convert to JSON option. You can select multiple files and 
+Within the SA Tools Hub, with an open Project, you can simply right click on .saanim files and use the Convert to JSON option. You can select multiple files at a time and convert them all at once.
 
 ### Method 2:
-The other method is a bit more involved. You can simply drag your *.saanim file into the AnimJSONConverter program *(**AnimJSONConverter.exe** in the bin folder of the SA Tools)*. This will convert the file into a *.json for use with this addon.
+In the **bin** folder of your SA Tools install location, you will find a program called **AnimJSONConverter**. Simply double click the program and it'll open a file dialog for you to select any .saanim files you want to convert to .json.
 
-This method can also be done via batch script.
-
-The below batch script will convert all *.saanim files within a folder recursively. This means if you have subfolders with animations, it will find those and convert them as well! Simply copy the below script, paste it into notepad, and press Save As. Be sure to set the filetype to all, and save as **[whateveryouwant].bat**
-```
-@ECHO OFF
-FOR /R %%a in (*.saanim) do "[YOUR\PATH\TO]\AnimJSONConverter.exe" "%%a"
-```
-**Note: Make sure that the "[YOUR\PATH\TO]" does not mainintain the brackets, ie "C:\SA Tools\"**
-
-Now all you have to do is put that batch file wherever you want to start converting files and run it.
-
-**Example:** Say you want to convert all of the Sonic Adventure 2 character animations. Simply drop a copy of your saved batch script into **[YourProject]/resource/gd_PC/** and run the script. It'll locate all of the animations that have been ripped and convert them to json files for you.
-
-## Importing Animation *.json Files
-Now comes the final step, actually importing the animations. Simply select your root object (the Armature), and go to the Load Anim JSON File button in the Scene Properties tab ![icon_sceneproperties].
-\
+## Importing Animation JSON Files
+Now comes the final step, actually importing the animations. Simply select your root object (the Armature).\
 ![scn_obj_arm]
-![pan_safileinfo_json]
+
+With the armature object selected, simply head to the Tools panel in the SA Tools tab, and use the **Import Anim** button.\
+![pan_animtools]
 
 You are able to select as many JSON files as you would like to import. Once you have selected the files you wish to import, press the Load Anim JSON File in the dialogue box and your animations will be assigned to this model & armature.
 
@@ -155,3 +148,9 @@ Walla! The model should now be in the correct pose for the start of the animatio
 [scn_obj_arm]:images/scene/blender-object_arm.png "Blender Scene with a Object converted to use Armature"
 
 [menu_file]:images/blender-file_menu_import.png "Blender's File Menu with Import Options Highlighted"
+
+[vp_tools]:images/viewport/viewport_tools.png "SA Tools Viewport Tools Panel"
+[pan_texlist]:images/panels/scene_texlist.png "SA Tools Viewport Scene Panel with Texlist Highlighted"
+[pan_teximport]:images/panels/scene_texlistimport.png "SA Tools Viewport Scene Panel with Texlist Import Option Highlighted"
+[pan_updmats]:images/panels/scene_updatemats.png "SA Tools Viewport Scene Panel Update Materials"
+[pan_animtools]:images/panels/tools_animationtools.png "SA Tools Viewport Tools Panel with Animation Tools Highlighted"
