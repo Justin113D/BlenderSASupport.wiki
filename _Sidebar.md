@@ -1,21 +1,21 @@
-**[Introduction](https://github.com/Justin113D/BlenderSASupport/wiki#how-to-create-model-mods-for-the-sonic-adventure-games)**
+## **[Introduction](Home)**
 
-**[Installation and Setup](Installation-and-Setup#how-to-install-the-blender-add-on)**
-- **[Blender Addon](Installation-and-Setup#how-to-install-the-blender-add-on)**
-- **[Getting SATools](Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
-- **[Modloaders](Installation-and-Setup#getting-the-sonic-adventure-tool-set)**
+## **[Installation and Setup](Installation-and-Setup)**
+- **[Installing the Addon](Installation-and-Setup#installing-the-addon)**
+- **[Getting the SA Tools](Installation-and-Setup#sonic-adventure-toolset)**
+- **[Modloaders](Installation-and-Setup#the-modloaders-for-sadx-and-sa2pc)**
 
-**[Ripping Models](Ripping-Models)**
+## **[Importing Models](Ripping-Models)**
 
-**[Asset Information](Asset-Info)**
+## **[Asset Information](Asset-Info)**
 - **[Sonic Adventure DX](Asset-Info#sonic-adventure)**
 - **[Sonic Adventure 2](Asset-Info#sonic-adventure-2)**
 
-**[Addon UI](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#blender-addon-ui)**
-- **[Import/Export](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#importexport)**
-- **[Tools](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#tools)**
-- **[File info](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#file-info)**
-- **[Object Properties](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#object-properties)**
-- **[Mesh Properties](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#mesh-properties)**
-- **[Material Properties](https://github.com/Justin113D/BlenderSASupport/wiki/Addon-UI#material-properties)**
-
+## **[Addon UI](Addon-UI)**
+- **[Import/Export](Addon-UI#importexport)**
+- **[Tools](Addon-UI#tools)**
+- **[Scene Information](Addon-UI#scene-information)**
+- **[Object & Mesh Properties](Addon-UI#object--mesh-properties)**
+- **[Level Properties](Addon-UI#level-properties)**
+- **[Material Properties](Addon-UI#material-properties)**
+- **[Quick Edit Menu](Addon-UI#quick-edit-menu)

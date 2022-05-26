@@ -1,72 +1,109 @@
-# Blender Addon UI
-The addon adds **several new submenus** to edit and set data necessary for exporting files. Here i will show and explain all new menus added. \
-**All buttons and toggles** *should* have **tooltips** that appear when **hovering above them**, in case you are forgetting what they are for and dont want to return to this page.
+<div style="text-align:center"><img src="images/logo/logo-ui.png" /></div>
+
+---
+
+![vp_ToolsOpen]\
+The addon adds **several new submenus** to edit and set data necessary for exporting files. Below are images and descriptions for each menu added by the addon.
+
+**All buttons and toggles** *should* have **tooltips** that appear when **hovering above them**. In the event they don't or a more detailed description is needed, you can find that below.
+
+To open the Sidebar where you can locate all of the below mentioned UI elements, press the **N key** with the cursor in the Viewport. 
 
 ## Import/Export
-- **[Topbar -> File -> Import](https://docs.blender.org/manual/en/latest/files/import_export.html)**
+- **[Topbar -> File -> Import](https://docs.blender.org/manual/en/latest/files/import_export.html) -> Sonic Adv. model/Sonic Adv. level**
 - **[Topbar -> File -> Export](https://docs.blender.org/manual/en/latest/files/import_export.html) ->
     SA Formats**
 
 ![menu_import]\
 ![menu_export]
 
-(Description WIP)
+Import/Export menu items found in the normal import/export locations within the Blender File menu.
 
 ## Tools
 - **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
-    [Sidebar -> Tools](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html#tool) -> 
-    SA Tools**
-- **[Properties Editor](https://docs.blender.org/manual/en/latest/editors/properties_editor.html) ->
-    [Workspace Tools](https://docs.blender.org/manual/en/latest/editors/properties_editor.html#active-tool-and-workspace-settings) ->
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
     SA Tools**
 
-![prop_satools]
-![prop_satoolsworkspace]
+![vp_Tools]
 
-(Description WIP)
+Contains buttons for importing models, exporting models, and various other supported items from the SA games.
 
-## File info
-- **[Properties Editor](https://docs.blender.org/manual/en/latest/editors/properties_editor.html#scene) ->
-    [Scene properties](https://docs.blender.org/manual/en/latest/scene_layout/scene/properties.html) ->
-    SA File info**
+## Scene Information
+- **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
+    Scene Information**
 
-![prop_safileinfo]
+![vp_Scene]
 
-(Description WIP)
+- **[Scene Properties](https://docs.blender.org/manual/en/latest/scene_layout/scene/properties.html) -> SA Scene Information**
 
-## Object properties
-- **[Properties Editor](https://docs.blender.org/manual/en/latest/editors/properties_editor.html#object) ->
-    [Object properties](https://docs.blender.org/manual/en/latest/scene_layout/object/properties/index.html) ->
-    SA Object Properties**
+![prop_Scene]
 
-![prop_saobject]
+Stores all Scene related information. Also stores a toggle for the Level Tools.
 
-(Description WIP)
+## Object & Mesh Properties
+- **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
+    Object & Mesh Properties**
 
-## Mesh Properties
-- **[Properties Editor](https://docs.blender.org/manual/en/latest/editors/properties_editor.html#object-data) ->
-    [Object Data properties (Mesh)](https://docs.blender.org/manual/en/latest/modeling/meshes/properties/object_data.html) ->
-    SA Mesh Properties**
+![vp_Object]
 
-![prop_samesh]
+Contains Object Flags and Mesh Properties.
 
-(Description WIP)
+## Level Properties
+- **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
+    LandEntry Properties**
+
+![vp_LandEntry]
+
+LandEntry/COL Surface Flags.
 
 ## Material Properties
+- **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
+    Material Properties**
+
+![vp_Material]
+
 - **[Properties Editor](https://docs.blender.org/manual/en/latest/editors/properties_editor.html#object-shading) ->
     [Material Properties](https://docs.blender.org/manual/en/latest/render/materials/index.html) ->
     SA Material Properties**
 
-![prop_samaterial]
+![prop_Material]
 
-(Description WIP)
+Contains current object materials and their SA specific properties.
+
+## Quick Edit Menu
+- **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
+    Quick Edit**
+
+![vp_QuickEdit]
+
+Quick Edit menu to assign various flags and properties to multiple objects at once.
+
+## Project Management
+- **[3D Viewport](https://docs.blender.org/manual/en/latest/editors/3dview/introduction.html) -> 
+    [Sidebar](https://docs.blender.org/manual/en/latest/editors/3dview/properties/sidebar.html) -> 
+    Project Management**
+
+![vp_Proj]
+
+If a valid SA Tools installation has been provided, this panel will be available. All buttons are used for quick access to the SA Tools directly from Blender.
 
 <!--All image reference go below this line.-->
-[prop_safileinfo]:images/panels/blender-sa_panel.png "SA File Info"
-[prop_saobject]:images/ui/saobjectprop-expanded.png "SA Object Properties"
-[prop_satools]:images/ui/satools-quickedit-expanded.png "SA Tools Panel"
-[prop_satoolsworkspace]:images/ui/satoolsworkspace-quickedit-expanded.png "SA Tools Panel in the Workspace Tool Tab"
-[prop_samesh]:images/ui/sameshprop.png "SA Mesh Properties"
-[prop_samaterial]:images/ui/samaterialprop.png "SA Material Properties"
 [menu_import]:images/blender-file_menu_import.png "Blender's File Menu with Import Options Highlighted"
 [menu_export]:images/blender-file_menu_export.png "Blender's File Menu with Export Options Highlighted"
+
+[prop_Material]:images/panels/material_panel.png "SA Material Properties"
+[prop_Scene]:images/panels/scene_panel.png "SA Scene Panel"
+
+[vp_ToolsOpen]:images/viewport_panels.png "Blender Viewport with SA Tools open"
+[vp_LandEntry]:images/viewport/viewport_landentry.png "SA Land Entry Editor Viewport Panel"
+[vp_Material]:images/viewport/viewport_material.png "SA Material Editor Viewport Panel"
+[vp_Object]:images/viewport/viewport_object.png "SA Object/Mesh Editor Viewport Panel"
+[vp_QuickEdit]:images/viewport/viewport_quickedit.png "SA Quick Edit Viewport Menu"
+[vp_Scene]:images/viewport/viewport_scene.png "SA Scene Editor Viewport Panel"
+[vp_Tools]:images/viewport/viewport_tools.png "SA Tools Viewport Panel"
+[vp_Proj]:images/viewport/viewport_projmanagement.png "SA Tools Project Management Viewport Panel"

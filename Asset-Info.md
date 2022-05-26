@@ -1,10 +1,10 @@
+<div style="text-align:center"><img src="images/logo/logo-asset.png" /></div>
 
+---
 
-
-# Game Asset Information
 This page is a quick guide you can reference for file information and where to locate files in SADX/SA2 Project setups.
 
-If you're looking for a guide on importing assets or setting up an Adventure Mod Project, go [here](Ripping-Models).
+If you're looking for a guide on importing assets from a project, please go [here](Ripping-Models).
 
 ## Model, Stage, Textures, and Animation File Info
 **Models are stored in** ***mdl** **files.**
@@ -45,57 +45,48 @@ If you're looking for a guide on importing assets or setting up an Adventure Mod
 - This format is shared between both games. 
 
 ## Asset Locations
-So you have your project and some general knowledge of how the formats work. Now you wanna get to importing these assets for your own purposes. In general, looking inside of the **Projects/[Project Name]** Directory will get you to what you need. Below should help you narrow down where to find specific items. All folder locations are relative to your root project folder.
+All assets can be found within any project folder created using the [SA Tools Hub](https://github.com/X-Hax/sa_tools/wiki/SA-Tools-Hub) from the [SA Tools Suite](https://github.com/X-Hax/sa_tools/wiki). Below is quick guide to help with looking for files. Each section will also contain links to where you can find more indepth information.
 ### Sonic Adventure
 - **Character Models**
-	- Found inside of **CHRMODELS/**
-	- All main playable characters are stored in the ***_OBJECTS** folders.
-	- All Character animations will be located inside of their respective ***_ACTIONS** folder.
-- **Misc Objects and Level Objects**
-	- These will be located inside of the **Objects/** folder.
-		- Misc and Common Objects will be in their respective folders.
-	- Most Level Objects will be located inside **Objects/Levels/[Stage Name]**
-	- Most animations stored in an **Anims/** or **Animations/** within the same folder as the file.
-- **Action Stages**
-	- Found inside of **Levels/**
-	- All stages use their common names making them easy to look for.
-	- Chaos 0's stage can be found in **BOSSCHAOS0MODELS/___LANDTABLEBOSSCHAOS0/**
-- **Adventure Fields**
-	- These are a little more spread out, below is a guide to finding them.
-		- Station Square Fields: **ADV00MODELS/___LANDTABLESS/**
-		- Egg Carrier Interior Fields: **ADV01CMODELS/___LANDTABLEEC/**
-		- Egg Carrier Exterior Fields: **ADV01MODELS/___LANDTABLEEC/**
-		- Mystic Ruins Fields: **ADV02MODELS/___LANDTABLEMR/**
-		- The Past Fields: **ADV03MODELS/___LANDTABLEPAST/**
+	- Found inside of the folder: **figure**
+	- Each subdirectory is named after each character. Their models and animations can be found inside of the **models** folder.
+- **Game Objects**
+	- Common game objects will be found in the **object** folder.
+	- Level objects will typically be stored in the **common/models** folders found within the respective stage folders.
+- **Levels**
+	- Action stages are all of the folders starting with **stg[id]**
+	- Boss stages are all folders starting with **boss**
+	- Adventure fields are all of the folders starting with **adv**
 - **Chao**
-	- Chao models and parts will be located in: **Chao/** 
-		- All models found in their respective folders.
-	- Chao Gardens & Chao Race will be found in: **Levels/**
-		- Mystic Ruin's Garden is an exception, it can be found in: 
-			-  **CHAOSTGGARDEN02MR_DAYTIME/** *Daytime Variant*
-			- **CHAOSTGGARDEN02MR_EVENING/** *Evening/Sunset Variant*
-			- **CHAOSTGGARDEN02MR_NIGHT/** *Nighttime Variant*
+	- **a_life** contains the animals and their barrier model.
+	- **chao** contains all other chao related info assets.
+		- Gardens, Chao Race, and the Black Market are stored in their respective folders starting with **stg_**.
+		- Chao Models are stored in **al_model**.
+		- Chao Animations are stored in **al_motion**.
+		- Objects and other data can be found in the **data** folder.
 
 - **Textures**
 	- These will be found in your ***game installation*** within the **system/** folder.
 
 **The below links are to more comprehensive lists for assets.**
-- [Character Models List (Incomplete)](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)
-- [Texture Archive List](http://info.sonicretro.org/SCHG:Sonic_Adventure/Textures)
+- [Character Models List (Incomplete/out of date)](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)
+- [Texture Archive List](https://github.com/X-Hax/SADXModdingGuide/wiki/List-of-PVMs)
 ***
 ### Sonic Adventure 2
 - **Character Models**
-	- All character models will be found in: **resource/gd_PC/**
+	- All character models will be found in: **figure/bin**
 		- Their animations will be stored in the **[character]mtn** folders.
 - **Misc Objects and Level Objects**
-	- Enemy models will be found in **Objects/Enemies**
-	- Stage objects can be located within the Objects folder of their respective Levels, eg. **Levels/Objects**
+	- Enemy models will be found in the **Enemy** folder.
+	- Most stage objects will be found in their respective stage folder inside the **models** folder.
 - **Stages**
-	- All levels will be located in their respective folder inside **Levels/**
+	- Action stages are all folders starting with **stg[id]**.
+	- Boss stages are all folders starting with **Boss**.
 - **Chao**
-	- Main Chao models will be found in **Data_DLL/AL_RootObject/**
-	- Chao Objects & Items are under common names in: **Data_DLL/**	
-	- Chao Animations are in **Data_DLL/al_motion_table/**
+	- All chao data can be found within the **Chao** folder.
+		- Gardens, Race Stages, Karate, and the Black Market can be found in their respective **stg** folders.
+	- Chao models can be found in the **models** folder.
+	- Chao Garden objects can be found in the **common** folder.
 
 **The below links are to more comprehensive lists for assets.**
 - [Character Models List](http://info.sonicretro.org/SCHG:Sonic_Adventure_2/Model_Files)
