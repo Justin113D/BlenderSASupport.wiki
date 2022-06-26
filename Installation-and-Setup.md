@@ -6,7 +6,10 @@
 The Addon is only supported on versions of [Blender](https://blender.org) 2.8 and above. A recommendation is to get Blender through [*Steam*](https://store.steampowered.com/app/365670). This will ensure you're always on the latest version. 
 
 ## Installing the Addon
-**1.** Download [the repository as a **.zip**](https://github.com/Justin113D/BlenderSASupport/archive/master.zip) (do not unpack it!) \
+**1.** Download the repository from one of the following methods:
+ + Download [the repository as a **.zip**](https://github.com/Justin113D/BlenderSASupport/archive/master.zip)
+ + Download the [latest release Source Code .zip](https://github.com/Justin113D/BlenderSASupport/releases/). Please make sure to rename the zip archive to remove any periods in the filename. ie, `BlenderSASupport-v.1.6.6-qf.zip` should be renamed to just `BlenderSASupport.zip`
+
 **2.** Run your version of **Blender** \
 **3.** Open the **preferences** and go to the **Add-ons** section \
 **4.** Press "**Install...**" in the top right \
