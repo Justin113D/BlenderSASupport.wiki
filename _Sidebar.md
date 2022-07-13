@@ -18,4 +18,7 @@
 - **[Object & Mesh Properties](Addon-UI#object--mesh-properties)**
 - **[Level Properties](Addon-UI#level-properties)**
 - **[Material Properties](Addon-UI#material-properties)**
-- **[Quick Edit Menu](Addon-UI#quick-edit-menu)
+- **[Quick Edit Menu](Addon-UI#quick-edit-menu)**
+
+## **Other Features**
+- **[Curve Export](Path-Creation)**
