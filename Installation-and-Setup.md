@@ -6,7 +6,7 @@
 The Addon is only supported on versions of [Blender](https://blender.org) 2.8 and above. A recommendation is to get Blender through [*Steam*](https://store.steampowered.com/app/365670). This will ensure you're always on the latest version. 
 
 ## Installing the Addon
-**1.** Download the [latest release Source Code .zip](https://github.com/Justin113D/BlenderSASupport/releases/). Please make sure to download the  `BlenderSASupport.zip` asset in the release.
+**1.** Download the [latest release](https://github.com/Justin113D/BlenderSASupport/releases/). Please make sure to download the  `BlenderSASupport.zip` asset in the release. \
 **2.** Run your version of **Blender** \
 **3.** Open the **preferences** and go to the **Add-ons** section \
 **4.** Press "**Install...**" in the top right \
