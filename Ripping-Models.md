@@ -113,7 +113,7 @@ Once here, change the Dope Sheet to the Actions Editor. Make sure the Armature f
 ![anm_dopesheet]
 
 In the Actions Editor window, there will be a large **New** button with a drop down next to it. Select the drop down, and then select your imported animation!\
-![anm_win_actionlist]
+![anm_win_actionslist]
 
 Walla! The model should now be in the correct pose for the start of the animation! Simply press play and the animation will begin.\
 ![ex_dxsonic_animated]
