@@ -139,7 +139,7 @@ Walla! The model should now be in the correct pose for the start of the animatio
 [ex_texpack]:images/examples/explorer-texpack.png "Example of a Texture Pack"
 [ex_dxsonic_animated]:images/examples/blender-animated_sonic.gif "SADX Sonic with an Imported Animation"
 
-[anm_win_actionslist]:images/animation/blender-action_window.png "The Action List Dropdown with an Action Highlighted"
+[anm_win_actionslist]:images/animation/blender-actions_window.png "The Action List Dropdown with an Action Highlighted"
 [anm_workspace_animation]:images/animation/blender-animations_workspace.png "Animations Workspace Tab Highlighted"
 [anm_dopesheet]:images/animation/blender-dope_sheet_to_action_editor.png "Menu in Dope Sheet with Actions Menu Highlighted"
 
